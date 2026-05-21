@@ -4,11 +4,12 @@ type buttonType={
   width: number | string,
   height: number | string,
   text:string,
+  onPress:()=>void
 }
-export default function GradientButton({width,height,text}:buttonType) {
+export default function GradientButton({width,height,text,onPress}:buttonType) {
   const buttonStyle = { width, height } as ViewStyle;
   return (
-    <TouchableOpacity style={buttonStyle}>
+    <TouchableOpacity style={buttonStyle} onPress={onPress}>
       <LinearGradient
         colors={["#82FD28", "#4F9A18"]}
         start={{ x: 0, y: 0 }}

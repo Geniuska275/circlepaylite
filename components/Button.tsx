@@ -1,11 +1,12 @@
 import { fonts } from '@/constants/fonts'
 import { StyleSheet, Text, TouchableOpacity } from 'react-native'
 type text={
-    text:string
+    text:string,
+    onPress:()=>void,
 }
-const Button = ({text}:text) => {
+const Button = ({text ,onPress}:text) => {
   return (
-    <TouchableOpacity
+    <TouchableOpacity onPress={onPress}
         style={{
           paddingVertical: 18,
           paddingHorizontal: 24,

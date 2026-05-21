@@ -38,7 +38,11 @@ const home = () => {
 </View>
   <View style={styles.button}>
     <GradientButton width={180} height={80} text='Get Started'/>
-    <Button text="Login" />
+    <Button text="Login" onPress={() =>{
+      console.log("fire!!")
+       router.push("/(auth)/login")
+       }} />
+
   </View>
     <View style={styles.license}>
       <Text style={styles.licenseText}>Licensed by Central Bank of Nigeria</Text>
